@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mirumirukotan.netlify.app/sitemap.xml

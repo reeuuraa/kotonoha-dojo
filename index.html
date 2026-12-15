@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1e3a5f" />
+  <title>ことのは道場｜古文単語300＋敬語30 確認テスト・例文穴埋め暗記ゲーム（無料）</title>
+  <meta name="description" content="高校古文・大学入試の古文単語300語と重要敬語30語をゲーム感覚で楽しく暗記できる無料学習サイト『ことのは道場』。100点満点の確認テスト実践編、例文穴埋め・傍線部読解、敬語判別、赤シート単語帳、きせかえガチャ、全国番付ランキング対応！" />
+  <meta name="keywords" content="ことのは道場,古文単語,古文単語300,古文 敬語30,古文単語 アプリ,古文単語 ゲーム,古文 確認テスト,例文 穴埋め,大学入試 古文,無料" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / SNS共有カード -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:site_name" content="ことのは道場" />
+  <meta property="og:title" content="ことのは道場｜古文単語300＋敬語30 確認テスト＆暗記ゲーム" />
+  <meta property="og:description" content="確認テスト実践編（100点満点）・例文穴埋め・かるた四択・敬語30判別・きせかえガチャ＆ランキング搭載の無料古文単語ゲーム！" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="ことのは道場｜古文単語300＋敬語30 暗記ゲーム" />
+  <meta name="twitter:description" content="スマホ＆PCで遊んで覚える古文単語300＋敬語30。100点満点確認テスト・例文穴埋め・全国番付ランキング対応！" />
+
+  <!-- 和風判子ファビコン＆PWAマニフェスト -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c83e37'/%3E%3Crect x='5' y='5' width='54' height='54' rx='10' fill='none' stroke='%23ffffff' stroke-opacity='0.45' stroke-width='2.5'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='serif' font-weight='700' font-size='36' fill='%23ffffff'%3E言%3C/text%3E%3C/svg%3E" />
+  <link rel="manifest" href="manifest.json" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&family=Shippori+Mincho:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=20261215" />
+
+  <!-- Google検索向け 構造化データ（JSON-LD） -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ことのは道場",
+    "alternateName": "Kotonoha Dojo 古文単語300＋敬語30 攻略ゲーム",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "All",
+    "inLanguage": "ja",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "JPY"
+    },
+    "description": "高校古文・大学入試の重要古文単語300語と敬語30語を、確認テスト実践編（100点満点）、例文穴埋め、かるた四択、60秒タイムアタック、赤シート単語帳、きせかえガチャ＆ランキングで楽しく学べる無料Webアプリ。"
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" id="btnHomeBrand" type="button">
+        <span class="brand-hanko" aria-hidden="true">言</span>
+        <span>
+          <span class="brand-title">ことのは道場</span>
+          <span class="brand-sub">古文単語300＋敬語30 確認テスト＆暗記ゲーム</span>
+        </span>
+      </button>
+
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <button class="nav-pill active" data-nav="home" type="button">道場ホーム</button>
+        <button class="nav-pill" data-nav="exam_quick" type="button">📝 確認テスト</button>
+        <button class="nav-pill" data-nav="gacha" type="button">🎰 ガチャ</button>
+        <button class="nav-pill" data-nav="ranking" type="button">🏆 番付</button>
+        <button class="nav-pill" data-nav="wordbook" type="button">単語帳</button>
+        <button class="coin-pill" id="btnCoinNav" data-nav="gacha" type="button" title="所持小判（ガチャへ）">🪙 <span id="navCoins">150</span></button>
+        <button class="account-pill" id="btnAccountNav" data-nav="profile" type="button" title="マイページ・ログイン／アカウント管理">
+          <span id="navAvatar">🌸</span>
+          <span id="navName">入門</span>
+          <span class="nav-lv" id="navLv">Lv.1</span>
+        </button>
+        <button class="icon-btn" id="btnSoundToggle" type="button" title="効果音のオン／オフ" aria-label="効果音切替">🔊</button>
+        <button class="icon-btn" id="btnThemeToggle" type="button" title="昼／夜桜テーマ切替" aria-label="テーマ切替">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="appRoot">
+    <!-- 検索エンジン・JS読み込み前向けの概要 -->
+    <noscript>
+      <section class="hero-banner">
+        <h1>ことのは道場｜古文単語300＋敬語30 無料暗記ゲーム＆確認テスト</h1>
+        <p>JavaScriptを有効にすると、確認テスト実践編（100点満点）、例文穴埋め、かるた四択、60秒タイムアタック、敬語30判別、赤シート単語帳、きせかえガチャ、全国番付ランキングがご利用いただけます。</p>
+      </section>
+    </noscript>
+  </main>
+
+  <footer class="seo-footer">
+    <div class="seo-footer-inner">
+      <h2>ことのは道場について（高校古文・大学入試 単語＆敬語トレーニング）</h2>
+      <p>
+        <strong>ことのは道場</strong>は、定期テストや大学入試（共通テスト・二次試験）で頻出する古文単語300語と最重要敬語30語を、
+        5章構成・全24回の小テスト範囲別で効率よく暗記できる無料Web学習ゲームです。
+        大問1（訳語5択マッチ）・大問2（例文現代語訳4択）・大問3（例文現代語訳記述）の100点満点「確認テスト実践編」をはじめ、
+        例文穴埋め、傍線部読解、敬語の種類判別、赤シート単語帳、レベル・番付ランキング・きせかえガチャに対応しています。
+      </p>
+    </div>
+  </footer>
+
+  <!-- モバイル専用：親指操作ボトムナビゲーション -->
+  <nav class="mobile-bottom-nav" aria-label="モバイルナビゲーション">
+    <button class="mb-tab active" data-nav="home" type="button"><span class="mb-ic">🏠</span><span>ホーム</span></button>
+    <button class="mb-tab" data-nav="exam_quick" type="button"><span class="mb-ic">📝</span><span>確認テスト</span></button>
+    <button class="mb-tab" data-nav="gacha" type="button"><span class="mb-ic">🎰</span><span>ガチャ</span></button>
+    <button class="mb-tab" data-nav="ranking" type="button"><span class="mb-ic">🏆</span><span>番付</span></button>
+    <button class="mb-tab" data-nav="wordbook" type="button"><span class="mb-ic">📖</span><span>単語帳</span></button>
+  </nav>
+
+  <div id="toastRoot" class="toast-stack" aria-live="polite"></div>
+  <div id="modalRoot" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+
+  <!-- 5章構成＋24回テストの語彙データ -->
+  <script src="data/ch1.js"></script>
+  <script src="data/ch2.js"></script>
+  <script src="data/ch3.js"></script>
+  <script src="data/ch4.js"></script>
+  <script src="data/keigo.js"></script>
+  <script src="data/tests.js"></script>
+
+  <!-- 音声・クラウド同期・プロフィール・ガチャ・確認テスト・保存・メインアプリ -->
+  <script src="js/sound.js?v=20261215"></script>
+  <script src="js/cloud.js?v=20261215"></script>
+  <script src="js/profile.js?v=20261215"></script>
+  <script src="js/gacha.js?v=20261215"></script>
+  <script src="js/exam.js?v=20261215"></script>
+  <script src="js/nepleague.js?v=20261215"></script>
+  <script src="js/storage.js?v=20261215"></script>
+  <script src="js/app.js?v=20261215"></script>
+</body>
+</html>

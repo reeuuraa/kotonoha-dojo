@@ -1,0 +1,10 @@
+{
+  "name": "ことのは道場｜古文単語300＋敬語30 攻略ゲーム",
+  "short_name": "ことのは道場",
+  "description": "古文単語300語＋敬語30語を確認テスト実践編・例文穴埋め・ガチャ＆全国番付で楽しく覚える無料学習ゲーム",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f3ea",
+  "theme_color": "#1e3a5f",
+  "lang": "ja"
+}
